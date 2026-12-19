@@ -23,17 +23,40 @@ I build backend services and mobile apps, and I run the infrastructure they live
 
 **Languages and frameworks**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,flutter,dart,php,laravel,python" />
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,flutter,dart,php,laravel,python&theme=light" alt="TypeScript, JavaScript, Node.js, Flutter, Dart, PHP, Laravel, Python" />
-</picture>
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="44" height="44" alt="TypeScript" title="TypeScript" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Light.svg" width="44" height="44" alt="Node.js" title="Node.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Light.svg" width="44" height="44" alt="Flutter" title="Flutter" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Light.svg" width="44" height="44" alt="Dart" title="Dart" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Light.svg" width="44" height="44" alt="PHP" title="PHP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Laravel-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Laravel-Light.svg" width="44" height="44" alt="Laravel" title="Laravel" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Light.svg" width="44" height="44" alt="Python" title="Python" /></picture>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="44" height="44" alt="HTML5" title="HTML5" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="44" height="44" alt="CSS3" title="CSS3" />
+</p>
 
 **Data and infrastructure**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,nginx,githubactions,linux,bash,azure,cloudflare" />
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,nginx,githubactions,linux,bash,azure,cloudflare&theme=light" alt="MySQL, PostgreSQL, Redis, Docker, Nginx, GitHub Actions, Linux, Bash, Azure, Cloudflare" />
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Light.svg" width="44" height="44" alt="MySQL" title="MySQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Light.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Light.svg" width="44" height="44" alt="Redis" title="Redis" /></picture>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="44" height="44" alt="Docker" title="Docker" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Nginx.svg" width="44" height="44" alt="Nginx" title="Nginx" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Light.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Light.svg" width="44" height="44" alt="Linux" title="Linux" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Bash-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Bash-Light.svg" width="44" height="44" alt="Bash" title="Bash" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Azure-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Azure-Light.svg" width="44" height="44" alt="Azure" title="Azure" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cloudflare-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cloudflare-Light.svg" width="44" height="44" alt="Cloudflare" title="Cloudflare" /></picture>
+</p>
+
+**Design and hardware**
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" /><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Light.svg" width="44" height="44" alt="Figma" title="Figma" /></picture>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Arduino.svg" width="44" height="44" alt="Arduino" title="Arduino" />
+</p>
 
 ## Selected work
 
